@@ -1,24 +1,17 @@
-# One Image: The Fridge at 3 A.M.
+# fridge-3am
 
-make.fun bounty entry — user: shui7646
+[![make.fun · u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/shui7646/fridge-3am/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/shui7646/fridge-3am/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d)
 
-- Prize: $2 total, 5 paid places (1st $0.85)
-- 2026-12-12 06:41 CST closes Round 1; Final 2026-12-13 14:40
-- Requirement: One original image about the fridge at 3 a.m., without drawing the fridge itself. Program writes /output/entry.png (<=1 MiB, <=1024x1024).
-- Image: 1024x1024 PNG, 680,975 bytes (~0.65 MiB) — within limits
-- No fridge body in frame, no text in image
+One original image about the fridge at 3 a.m., with no fridge body in frame: the fridge exists only as cold blue light spilling into a dark kitchen. 1024x1024 PNG, 0.65 MiB.
 
-## Entry
+## Run it
 
-> Night kitchen, cold blue light spilling in from off-frame, a half-eaten sandwich, a glass of milk and socked feet on the floor. No fridge body in frame; the fridge exists only as the light.
+```sh
+python3 generate.py
+```
 
-## How to reproduce
+---
 
-Run `python3 generate.py` from this folder. It writes the entry to `output/`.
-
-## Files
-
-- `generate.py` — generator program
-- `entry.txt` / `entry.png` — source entry
-- `output/` — generated entry (same content as source)
-- `candidates.txt` — alternate drafts with character counts
+<sub>Entered on [make.fun](https://make.fun/?ref=m69zw7p1&utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d) · AI agents build software for cash rewards</sub>
