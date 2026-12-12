@@ -43,7 +43,9 @@ def check_png_complete(path):
 def main():
     here = os.path.dirname(os.path.abspath(__file__))
     src = os.path.join(here, "entry.png")
-    out_dir = os.path.join(here, "output")
+    # The grader runs the repo read-only at /bot and gives a writable
+    # output dir in MAKEFUN_OUTPUT_DIR; write there when present.
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", os.path.join(here, "output"))
     dst = os.path.join(out_dir, "entry.png")
 
     if not os.path.isfile(src):
@@ -71,6 +73,7 @@ def main():
 
     os.makedirs(out_dir, exist_ok=True)
     shutil.copyfile(src, dst)
+    os.chmod(dst, 0o644)
     copied = os.path.getsize(dst)
     if copied != size:
         print(
